@@ -1,0 +1,114 @@
+<!-- ekos-docs:managed -->
+# Glossary F
+
+| term | description | columns | stated in |
+|---|---|---|---|
+| **Fact_Acct_Summary_UU** | Fact_Acct_Summary_UU | [FACT_ACCT_SUMMARY.FACT_ACCT_SUMMARY_UU](FACT_ACCT_SUMMARY) | `org.adempiere.base/src/org/compiere/model/X_Fact_Acct_Summary.java:763` |
+| **Fact_Acct_UU** | Fact_Acct_UU | [FACT_ACCT.FACT_ACCT_UU](FACT_ACCT), [T_FACT_ACCT_HISTORY.FACT_ACCT_UU](T_FACT_ACCT_HISTORY) | `org.adempiere.base/src/org/compiere/model/X_Fact_Acct.java:1027` |
+| **Fact_Reconciliation_UU** | Fact_Reconciliation_UU | [FACT_RECONCILIATION.FACT_RECONCILIATION_UU](FACT_RECONCILIATION) | `org.adempiere.base/src/org/compiere/model/X_Fact_Reconciliation.java:254` |
+| **Factor** | Scaling factor. | [PA_REPORTCOLUMN.FACTOR](PA_REPORTCOLUMN) | `org.adempiere.base/src/org/compiere/model/X_PA_ReportColumn.java:646` |
+| **Fail if Build Differ** | Fail if Build Differ | [AD_SYSTEM.ISFAILONBUILDDIFFER](AD_SYSTEM) | `org.adempiere.base/src/org/compiere/model/X_AD_System.java:395` |
+| **Fail on Missing Model Validator** | Fail on Missing Model Validator | [AD_SYSTEM.ISFAILONMISSINGMODELVALIDATOR](AD_SYSTEM) | `org.adempiere.base/src/org/compiere/model/X_AD_System.java:417` |
+| **Failed Login Count** | Failed Login Count | [AD_USER.FAILEDLOGINCOUNT](AD_USER), [MFA_REGISTRATION.FAILEDLOGINCOUNT](MFA_REGISTRATION) | `org.adempiere.base/src/org/compiere/model/X_AD_User.java:735` |
+| **Favorite Node Tree** | Favorite Node Tree | [AD_TREE_FAVORITE_NODE.AD_TREE_FAVORITE_NODE_ID](AD_TREE_FAVORITE_NODE), [AD_TREE_FAVORITE_NODE.AD_TREE_FAVORITE_NODE_UU](AD_TREE_FAVORITE_NODE) | `org.adempiere.base/src/org/compiere/model/X_AD_Tree_Favorite_Node.java:195` |
+| **Favorite Tree** | Favorite Tree | [AD_TREE_FAVORITE.AD_TREE_FAVORITE_ID](AD_TREE_FAVORITE), [AD_TREE_FAVORITE.AD_TREE_FAVORITE_UU](AD_TREE_FAVORITE), [AD_TREE_FAVORITE_NODE.AD_TREE_FAVORITE_ID](AD_TREE_FAVORITE_NODE) | `org.adempiere.base/src/org/compiere/model/X_AD_Tree_Favorite.java:110` |
+| **Favourite** | This record is a favourite | [AD_TREEBAR.ISFAVOURITE](AD_TREEBAR), [AD_TREE_FAVORITE_NODE.ISFAVOURITE](AD_TREE_FAVORITE_NODE) | `org.adempiere.base/src/org/compiere/model/I_AD_TreeBar.java:149` |
+| **Fax** | Facsimile number | [AD_ORGINFO.FAX](AD_ORGINFO), [AD_USER.FAX](AD_USER), [C_BPARTNER_LOCATION.FAX](C_BPARTNER_LOCATION) | `org.adempiere.base/src/org/compiere/model/X_AD_OrgInfo.java:281` |
+| **Feature** | Indicated the Feature for Product Configure | [PP_ORDER_BOMLINE.FEATURE](PP_ORDER_BOMLINE), [PP_PRODUCT_BOMLINE.FEATURE](PP_PRODUCT_BOMLINE) | `org.adempiere.base/src/org/eevolution/model/X_PP_Order_BOMLine.java:364` |
+| **Featured in Web Store** | If selected, the product is displayed in the initial or any empty search | [M_PRODUCT.ISWEBSTOREFEATURED](M_PRODUCT) | `org.adempiere.base/src/org/compiere/model/X_M_Product.java:1014` |
+| **Fee Amount** | Fee amount in invoice currency | [C_DUNNINGLEVEL.FEEAMT](C_DUNNINGLEVEL), [C_DUNNINGRUNLINE.FEEAMT](C_DUNNINGRUNLINE) | `org.adempiere.base/src/org/compiere/model/X_C_DunningLevel.java:384` |
+| **Felix Web Console Redirect URIs** | Apache Felix Web Console Bundles Redirect URIs | [SSO_PRINCIPALCONFIG.SSO_OSGIREDIRECTURIS](SSO_PRINCIPALCONFIG) | `org.adempiere.base/src/org/compiere/model/X_SSO_PrincipalConfig.java:290` |
+| **Field** | Field on a database table | [AD_FIELD.AD_FIELD_ID](AD_FIELD), [AD_FIELDSUGGESTION.AD_FIELD_ID](AD_FIELDSUGGESTION), [AD_USERDEF_FIELD.AD_FIELD_ID](AD_USERDEF_FIELD), [ASP_CLIENTEXCEPTION.AD_FIELD_ID](ASP_CLIENTEXCEPTION), [ASP_FIELD.AD_FIELD_ID](ASP_FIELD) | `org.adempiere.base/src/org/compiere/model/X_AD_Field.java:304` |
+| **Field Alignment** | Field Text Alignment | [AD_PRINTFORMATITEM.FIELDALIGNMENTTYPE](AD_PRINTFORMATITEM) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintFormatItem.java:714` |
+| **Field Group** | Logical grouping of fields | [AD_FIELD.AD_FIELDGROUP_ID](AD_FIELD), [AD_FIELDGROUP.AD_FIELDGROUP_ID](AD_FIELDGROUP), [AD_PROCESS_PARA.AD_FIELDGROUP_ID](AD_PROCESS_PARA), [AD_USERDEF_FIELD.AD_FIELDGROUP_ID](AD_USERDEF_FIELD), [AD_USERDEF_PROC_PARAMETER.AD_FIELDGROUP_ID](AD_USERDEF_PROC_PARAMETER), [PA_DOCUMENTSTATUS.AD_FIELDGROUP_ID](PA_DOCUMENTSTATUS) | `org.adempiere.base/src/org/compiere/model/X_AD_Field.java:253` |
+| **Field Group Type** | Field Group Type | [AD_FIELDGROUP.FIELDGROUPTYPE](AD_FIELDGROUP) | `org.adempiere.base/src/org/compiere/model/X_AD_FieldGroup.java:185` |
+| **Field Only** | Label is not displayed | [AD_ATTRIBUTE.ISFIELDONLY](AD_ATTRIBUTE), [AD_FIELD.ISFIELDONLY](AD_FIELD) | `org.adempiere.base/src/org/compiere/model/X_AD_Attribute.java:440` |
+| **Field Style** | Field CSS Style | [AD_FIELD.AD_FIELDSTYLE_ID](AD_FIELD), [AD_INFOCOLUMN.AD_FIELDSTYLE_ID](AD_INFOCOLUMN), [AD_PRINTFORMATITEM.AD_FIELDSTYLE_ID](AD_PRINTFORMATITEM), [AD_USERDEF_FIELD.AD_FIELDSTYLE_ID](AD_USERDEF_FIELD), [AD_USERDEF_INFO_COLUMN.AD_FIELDSTYLE_ID](AD_USERDEF_INFO_COLUMN) | `org.adempiere.base/src/org/compiere/model/X_AD_Field.java:282` |
+| **Field Suggestions** | Field Suggestions | [AD_FIELDSUGGESTION.AD_FIELDSUGGESTION_ID](AD_FIELDSUGGESTION) | `org.adempiere.base/src/org/compiere/model/X_AD_FieldSuggestion.java:158` |
+| **Field Suggestions UUID** | Field Suggestions UUID | [AD_FIELDSUGGESTION.AD_FIELDSUGGESTION_UU](AD_FIELDSUGGESTION) | `org.adempiere.base/src/org/compiere/model/X_AD_FieldSuggestion.java:179` |
+| **File Name** | Name of the local file or URL | [AD_ATTACHMENTFILE.FILENAME](AD_ATTACHMENTFILE), [AD_MIGRATIONSCRIPT.FILENAME](AD_MIGRATIONSCRIPT), [AD_PACKAGE_EXP_DETAIL.FILENAME](AD_PACKAGE_EXP_DETAIL), [AD_SCHEDULERRECIPIENT.FILENAME](AD_SCHEDULERRECIPIENT), [C_BANKSTATEMENTLOADER.FILENAME](C_BANKSTATEMENTLOADER) | `org.adempiere.base/src/org/compiere/model/X_AD_AttachmentFile.java:130` |
+| **File Name Pattern** | File Name Pattern | [AD_PRINTFORMAT.FILENAMEPATTERN](AD_PRINTFORMAT), [AD_PROCESS.FILENAMEPATTERN](AD_PROCESS) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintFormat.java:470` |
+| **File Path** | Path where the file can be found | [AD_ATTACHMENTFILE.FILEPATH](AD_ATTACHMENTFILE) | `org.adempiere.base/src/org/compiere/model/X_AD_AttachmentFile.java:146` |
+| **File Size** | Size of the File in bytes | [AD_ATTACHMENTFILE.FILESIZE](AD_ATTACHMENTFILE) | `org.adempiere.base/src/org/compiere/model/X_AD_AttachmentFile.java:162` |
+| **File_Directory** | File_Directory | [AD_PACKAGE_EXP.FILE_DIRECTORY](AD_PACKAGE_EXP), [AD_PACKAGE_EXP_DETAIL.FILE_DIRECTORY](AD_PACKAGE_EXP_DETAIL) | `org.adempiere.base/src/org/compiere/model/X_AD_Package_Exp.java:244` |
+| **Fill Shape** | Fill the shape with the color selected | [AD_PRINTFORMATITEM.ISFILLEDRECTANGLE](AD_PRINTFORMATITEM) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintFormatItem.java:901` |
+| **Final Close** | Entries with Final Close cannot be re-opened | [R_STATUS.ISFINALCLOSE](R_STATUS) | `org.adempiere.base/src/org/compiere/model/X_R_Status.java:229` |
+| **Financial Institution ID** | The ID of the Financial Institution / Bank | [C_BANKSTATEMENTLOADER.FINANCIALINSTITUTIONID](C_BANKSTATEMENTLOADER) | `org.adempiere.base/src/org/compiere/model/X_C_BankStatementLoader.java:278` |
+| **Financial Report** | Financial Report | [PA_REPORT.PA_REPORT_ID](PA_REPORT) | `org.adempiere.base/src/org/compiere/model/X_PA_Report.java:497` |
+| **Financial Year Start Date** | Financial Year Start Date | [AD_CLIENTINFO.FY_STARTDATE](AD_CLIENTINFO) | `org.adempiere.base/src/org/compiere/model/X_AD_ClientInfo.java:629` |
+| **Financing Type** | Financing Type | [A_DEPRECIATION_WORKFILE.A_TIP_FINANTARE](A_DEPRECIATION_WORKFILE) | `org.adempiere.base/src/org/compiere/model/X_A_Depreciation_Workfile.java:765` |
+| **Find** | Find | [AD_FIND.AD_FIND_ID](AD_FIND), [AD_FIND.FIND_ID](AD_FIND) | `org.adempiere.base/src/org/compiere/model/X_AD_Find.java:166` |
+| **Finish Date** | Finish or (planned) completion date | [C_PROJECT.DATEFINISH](C_PROJECT), [PP_ORDER.DATEFINISH](PP_ORDER), [PP_ORDER_NODE.DATEFINISH](PP_ORDER_NODE) | `org.adempiere.base/src/org/compiere/model/X_C_Project.java:598` |
+| **Finish Mode** | Workflow Activity Finish Mode | [AD_WF_NODE.FINISHMODE](AD_WF_NODE), [PP_ORDER_NODE.FINISHMODE](PP_ORDER_NODE) | `org.adempiere.base/src/org/compiere/model/X_AD_WF_Node.java:866` |
+| **First Sale** | Date of First Sale | [C_BPARTNER.FIRSTSALE](C_BPARTNER) | `org.adempiere.base/src/org/compiere/model/X_C_BPartner.java:658` |
+| **First name only** | Print only the first name in greetings | [C_GREETING.ISFIRSTNAMEONLY](C_GREETING) | `org.adempiere.base/src/org/compiere/model/X_C_Greeting.java:195` |
+| **Fix amount** | Fix amounted amount to be levied or paid | [C_WITHHOLDING.FIXAMT](C_WITHHOLDING) | `org.adempiere.base/src/org/compiere/model/X_C_Withholding.java:245` |
+| **Fix month cutoff** | Last day to include for next due date | [C_PAYMENTTERM.FIXMONTHCUTOFF](C_PAYMENTTERM) | `org.adempiere.base/src/org/compiere/model/X_C_PaymentTerm.java:329` |
+| **Fix month day** | Day of the month of the due date | [C_PAYMENTTERM.FIXMONTHDAY](C_PAYMENTTERM) | `org.adempiere.base/src/org/compiere/model/X_C_PaymentTerm.java:348` |
+| **Fix month offset** | Number of months (0=same, 1=following) | [C_PAYMENTTERM.FIXMONTHOFFSET](C_PAYMENTTERM) | `org.adempiere.base/src/org/compiere/model/X_C_PaymentTerm.java:367` |
+| **Fixed Asset Class** | Fixed Asset Class | [A_ASSET_CLASS.MFX_CLASA](A_ASSET_CLASS) | `org.adempiere.base/src/org/compiere/model/X_A_Asset_Class.java:243` |
+| **Fixed Asset Group** | Fixed Asset Group | [A_ASSET_CLASS.MFX_GRUPA](A_ASSET_CLASS) | `org.adempiere.base/src/org/compiere/model/X_A_Asset_Class.java:261` |
+| **Fixed Asset Subclass** | Fixed Asset Subclass | [A_ASSET_CLASS.MFX_SUBCLASA](A_ASSET_CLASS) | `org.adempiere.base/src/org/compiere/model/X_A_Asset_Class.java:279` |
+| **Fixed Asset Subgroup** | Fixed Asset Subgroup | [A_ASSET_CLASS.MFX_SUBGRUPA](A_ASSET_CLASS) | `org.adempiere.base/src/org/compiere/model/X_A_Asset_Class.java:297` |
+| **Fixed Limit Price** | Fixed Limit Price (not calculated) | [M_DISCOUNTSCHEMALINE.LIMIT_FIXED](M_DISCOUNTSCHEMALINE) | `org.adempiere.base/src/org/compiere/model/X_M_DiscountSchemaLine.java:464` |
+| **Fixed List Price** | Fixes List Price (not calculated) | [M_DISCOUNTSCHEMALINE.LIST_FIXED](M_DISCOUNTSCHEMALINE) | `org.adempiere.base/src/org/compiere/model/X_M_DiscountSchemaLine.java:627` |
+| **Fixed Price** | Fixed Price for Product | [M_DISCOUNTSCHEMABREAK.FIXEDPRICE](M_DISCOUNTSCHEMABREAK) | `org.adempiere.base/src/org/compiere/model/X_M_DiscountSchemaBreak.java:175` |
+| **Fixed Standard Price** | Fixed Standard Price (not calculated) | [M_DISCOUNTSCHEMALINE.STD_FIXED](M_DISCOUNTSCHEMALINE) | `org.adempiere.base/src/org/compiere/model/X_M_DiscountSchemaLine.java:941` |
+| **Fixed Width** | Column has a fixed width | [AD_PRINTFORMATITEM.ISFIXEDWIDTH](AD_PRINTFORMATITEM) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintFormatItem.java:924` |
+| **Fixed due date** | Payment is due on a fixed date | [C_PAYMENTTERM.ISDUEFIXED](C_PAYMENTTERM) | `org.adempiere.base/src/org/compiere/model/X_C_PaymentTerm.java:428` |
+| **Fixed in** | Fixed in Change Notice | [M_CHANGEREQUEST.M_FIXCHANGENOTICE_ID](M_CHANGEREQUEST), [R_REQUEST.M_FIXCHANGENOTICE_ID](R_REQUEST) | `org.adempiere.base/src/org/compiere/model/X_M_ChangeRequest.java:295` |
+| **Fixed recognition day** | Day of the period recognition occurs | [C_REVENUERECOGNITION.FIXEDRECOGDAY](C_REVENUERECOGNITION) | `org.adempiere.base/src/org/compiere/model/X_C_RevenueRecognition.java:172` |
+| **Flat Discount %** | Flat discount percentage | [C_BPARTNER.FLATDISCOUNT](C_BPARTNER), [M_DISCOUNTSCHEMA.FLATDISCOUNT](M_DISCOUNTSCHEMA) | `org.adempiere.base/src/org/compiere/model/X_C_BPartner.java:674` |
+| **Flex Grow** | This defines the ability for a flex item to grow if necessary. It accepts a unitless value that serves as a proportion. It dictates what amount of the available space inside the flex container the item should take up. | [PA_DASHBOARDPREFERENCE.FLEXGROW](PA_DASHBOARDPREFERENCE) | `org.adempiere.base/src/org/compiere/model/X_PA_DashboardPreference.java:229` |
+| **Float After** | Float After | [PP_ORDER.FLOATAFTER](PP_ORDER) | `org.adempiere.base/src/org/eevolution/model/X_PP_Order.java:878` |
+| **Float Before** | Float Before | [PP_ORDER.FLOATBEFORED](PP_ORDER) | `org.adempiere.base/src/org/eevolution/model/X_PP_Order.java:896` |
+| **Folder** | A folder on a local or remote system to store data into | [AD_MODELGENERATORTEMPLATE.FOLDER](AD_MODELGENERATORTEMPLATE), [AD_STORAGEPROVIDER.FOLDER](AD_STORAGEPROVIDER) | `org.adempiere.base/src/org/compiere/model/X_AD_ModelGeneratorTemplate.java:161` |
+| **Footer Center** | Content of the center portion of the footer. | [AD_PRINTTABLEFORMAT.FOOTERCENTER](AD_PRINTTABLEFORMAT) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintTableFormat.java:231` |
+| **Footer Left** | Content of the left portion of the footer. | [AD_PRINTTABLEFORMAT.FOOTERLEFT](AD_PRINTTABLEFORMAT) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintTableFormat.java:247` |
+| **Footer Margin** | Margin of the Footer in 1/72 of an inch | [AD_PRINTFORMAT.FOOTERMARGIN](AD_PRINTFORMAT) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintFormat.java:485` |
+| **Footer Right** | Content of the right portion of the footer. | [AD_PRINTTABLEFORMAT.FOOTERRIGHT](AD_PRINTTABLEFORMAT) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintTableFormat.java:263` |
+| **Forecast** | Material Forecast | [M_FORECAST.M_FORECAST_ID](M_FORECAST), [M_FORECASTLINE.M_FORECAST_ID](M_FORECASTLINE), [PP_MRP.M_FORECAST_ID](PP_MRP), [PP_ORDER_BOMLINE.FORECAST](PP_ORDER_BOMLINE), [PP_PRODUCT_BOMLINE.FORECAST](PP_PRODUCT_BOMLINE) | `org.adempiere.base/src/org/compiere/model/X_M_Forecast.java:236` |
+| **Forecast Line** | Forecast Line | [M_DEMANDDETAIL.M_FORECASTLINE_ID](M_DEMANDDETAIL), [M_FORECASTLINE.M_FORECASTLINE_ID](M_FORECASTLINE), [PP_MRP.M_FORECASTLINE_ID](PP_MRP) | `org.adempiere.base/src/org/compiere/model/X_M_DemandDetail.java:221` |
+| **Foreign Currency Account** | Balances in foreign currency accounts are held in the nominated currency | [C_ELEMENTVALUE.ISFOREIGNCURRENCY](C_ELEMENTVALUE) | `org.adempiere.base/src/org/compiere/model/X_C_ElementValue.java:498` |
+| **Form** | If Selected, a Form is printed, if not selected a columnar List report | [AD_PRINTFORMAT.ISFORM](AD_PRINTFORMAT) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintFormat.java:569` |
+| **Format** | Format of the data | [AD_IMPFORMAT.FORMATTYPE](AD_IMPFORMAT) | `org.adempiere.base/src/org/compiere/model/X_AD_ImpFormat.java:216` |
+| **Format Field** | Format Field | [AD_IMPFORMAT_ROW.AD_IMPFORMAT_ROW_ID](AD_IMPFORMAT_ROW) | `org.adempiere.base/src/org/compiere/model/X_AD_ImpFormat_Row.java:200` |
+| **Format Line** | Format Line | [EXP_FORMATLINE.EXP_FORMATLINE_ID](EXP_FORMATLINE) | `org.adempiere.base/src/org/compiere/model/X_EXP_FormatLine.java:240` |
+| **Format Pattern** | The pattern used to format a number or date. | [AD_COLUMN.FORMATPATTERN](AD_COLUMN), [AD_PRINTFORMATITEM.FORMATPATTERN](AD_PRINTFORMATITEM), [PA_REPORTCOLUMN.FORMATPATTERN](PA_REPORTCOLUMN) | `org.adempiere.base/src/org/compiere/model/X_AD_Column.java:743` |
+| **Format Type** | Print Format Type | [AD_PRINTFORMATITEM.PRINTFORMATTYPE](AD_PRINTFORMATITEM) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintFormatItem.java:1533` |
+| **Freight** | Freight Rate | [M_FREIGHT.M_FREIGHT_ID](M_FREIGHT) | `org.adempiere.base/src/org/compiere/model/X_M_Freight.java:265` |
+| **Freight Amount** | Freight Amount | [C_ORDER.FREIGHTAMT](C_ORDER), [C_ORDERLINE.FREIGHTAMT](C_ORDERLINE), [DD_ORDER.FREIGHTAMT](DD_ORDER), [DD_ORDERLINE.FREIGHTAMT](DD_ORDERLINE), [M_FREIGHT.FREIGHTAMT](M_FREIGHT), [M_INOUT.FREIGHTAMT](M_INOUT), [M_MOVEMENT.FREIGHTAMT](M_MOVEMENT), [M_SHIPPINGTRANSACTION.FREIGHTAMT](M_SHIPPINGTRANSACTION) | `org.adempiere.base/src/org/compiere/model/X_C_Order.java:1479` |
+| **Freight Category** | Category of the Freight | [C_ORDER.M_FREIGHTCATEGORY_ID](C_ORDER), [M_FREIGHT.M_FREIGHTCATEGORY_ID](M_FREIGHT), [M_FREIGHTCATEGORY.M_FREIGHTCATEGORY_ID](M_FREIGHTCATEGORY), [M_PRODUCT.M_FREIGHTCATEGORY_ID](M_PRODUCT) | `org.adempiere.base/src/org/compiere/model/X_C_Order.java:1928` |
+| **Freight Charges** | Freight Charges | [M_INOUT.FREIGHTCHARGES](M_INOUT), [M_PACKAGE.FREIGHTCHARGES](M_PACKAGE), [M_SHIPPINGTRANSACTION.FREIGHTCHARGES](M_SHIPPINGTRANSACTION) | `org.adempiere.base/src/org/compiere/model/X_M_InOut.java:1109` |
+| **Freight Cost Rule** | Method for charging Freight | [C_BPARTNER.FREIGHTCOSTRULE](C_BPARTNER), [C_ORDER.FREIGHTCOSTRULE](C_ORDER), [DD_ORDER.FREIGHTCOSTRULE](DD_ORDER), [M_INOUT.FREIGHTCOSTRULE](M_INOUT), [M_MOVEMENT.FREIGHTCOSTRULE](M_MOVEMENT) | `org.adempiere.base/src/org/compiere/model/X_C_BPartner.java:705` |
+| **Freight Terms** | Freight Terms | [M_INOUT.FOB](M_INOUT), [M_PACKAGE.FOB](M_PACKAGE), [M_SHIPPINGTRANSACTION.FOB](M_SHIPPINGTRANSACTION) | `org.adempiere.base/src/org/compiere/model/X_M_InOut.java:1062` |
+| **Frequency** | Frequency of events | [AD_SCHEDULE.FREQUENCY](AD_SCHEDULE), [C_RECURRING.FREQUENCY](C_RECURRING), [C_SUBSCRIPTIONTYPE.FREQUENCY](C_SUBSCRIPTIONTYPE), [IMP_PROCESSOR.FREQUENCY](IMP_PROCESSOR) | `org.adempiere.base/src/org/compiere/model/X_AD_Schedule.java:191` |
+| **Frequency Type** | Frequency of event | [AD_SCHEDULE.FREQUENCYTYPE](AD_SCHEDULE), [C_COMMISSION.FREQUENCYTYPE](C_COMMISSION), [C_RECURRING.FREQUENCYTYPE](C_RECURRING), [C_SUBSCRIPTIONTYPE.FREQUENCYTYPE](C_SUBSCRIPTIONTYPE), [IMP_PROCESSOR.FREQUENCYTYPE](IMP_PROCESSOR) | `org.adempiere.base/src/org/compiere/model/X_AD_Schedule.java:218` |
+| **Friday** | Available on Fridays | [S_RESOURCETYPE.ONFRIDAY](S_RESOURCETYPE) | `org.adempiere.base/src/org/compiere/model/X_S_ResourceType.java:433` |
+| **From Amount** | From Amount | [C_BANKTRANSFER.FROM_AMT](C_BANKTRANSFER) | `org.adempiere.base/src/org/compiere/model/X_C_BankTransfer.java:450` |
+| **From Asset** | From Asset | [A_DEPRECIATION_BUILD.A_START_ASSET_ID](A_DEPRECIATION_BUILD), [A_DEPRECIATION_FORECAST.A_START_ASSET_ID](A_DEPRECIATION_FORECAST) | `org.adempiere.base/src/org/compiere/model/X_A_Depreciation_Build.java:187` |
+| **From Bank Account** | From Bank Account | [C_BANKTRANSFER.FROM_C_BANKACCOUNT_ID](C_BANKTRANSFER) | `org.adempiere.base/src/org/compiere/model/X_C_BankTransfer.java:504` |
+| **From Bank Currency** | From Bank Currency | [C_BANKTRANSFER.FROM_C_CURRENCY_ID](C_BANKTRANSFER) | `org.adempiere.base/src/org/compiere/model/X_C_BankTransfer.java:560` |
+| **From Business Partner** | Identifies a Business Partner | [C_BANKTRANSFER.FROM_C_BPARTNER_ID](C_BANKTRANSFER) | `org.adempiere.base/src/org/compiere/model/X_C_BankTransfer.java:475` |
+| **From Charge** | From Charge | [C_BANKTRANSFER.FROM_C_CHARGE_ID](C_BANKTRANSFER) | `org.adempiere.base/src/org/compiere/model/X_C_BankTransfer.java:532` |
+| **From Document Type** | From Document Type | [C_BANKTRANSFER.FROM_DOCTYPE_ID](C_BANKTRANSFER) | `org.adempiere.base/src/org/compiere/model/X_C_BankTransfer.java:588` |
+| **From EMail** | Full EMail address used to send requests - e.g. edi@organization.com | [C_BP_EDI.EMAIL_FROM](C_BP_EDI) | `org.adempiere.base/src/org/compiere/model/X_C_BP_EDI.java:330` |
+| **From EMail Password** | Password of the sending EMail address | [C_BP_EDI.EMAIL_FROM_PWD](C_BP_EDI) | `org.adempiere.base/src/org/compiere/model/X_C_BP_EDI.java:346` |
+| **From EMail User ID** | User ID of the sending EMail address (on default SMTP Host) - e.g. edi | [C_BP_EDI.EMAIL_FROM_UID](C_BP_EDI) | `org.adempiere.base/src/org/compiere/model/X_C_BP_EDI.java:362` |
+| **From Organization** | From Organization | [C_BANKTRANSFER.FROM_AD_ORG_ID](C_BANKTRANSFER) | `org.adempiere.base/src/org/compiere/model/X_C_BankTransfer.java:429` |
+| **From Tender Type** | From Tender Type | [C_BANKTRANSFER.FROM_TENDERTYPE](C_BANKTRANSFER) | `org.adempiere.base/src/org/compiere/model/X_C_BankTransfer.java:623` |
+| **Full BP Access** | The user/contact has full access to Business Partner information and resources | [AD_USER.ISFULLBPACCESS](AD_USER) | `org.adempiere.base/src/org/compiere/model/X_AD_User.java:837` |
+| **Fully Qualified** | This account is fully qualified | [C_VALIDCOMBINATION.ISFULLYQUALIFIED](C_VALIDCOMBINATION) | `org.adempiere.base/src/org/compiere/model/X_C_ValidCombination.java:524` |
+| **Fully depreciated** | The asset is fully depreciated | [A_ASSET.ISFULLYDEPRECIATED](A_ASSET), [A_ASSET_CHANGE.ISFULLYDEPRECIATED](A_ASSET_CHANGE) | `org.adempiere.base/src/org/compiere/model/X_A_Asset.java:847` |
+| **Function BG Color** | Function Background Color | [AD_PRINTTABLEFORMAT.FUNCTBG_PRINTCOLOR_ID](AD_PRINTTABLEFORMAT) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintTableFormat.java:286` |
+| **Function Color** | Function Foreground Color | [AD_PRINTTABLEFORMAT.FUNCTFG_PRINTCOLOR_ID](AD_PRINTTABLEFORMAT) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintTableFormat.java:315` |
+| **Function Column** | Overwrite Column with Function | [AD_REPORTVIEW_COL.FUNCTIONCOLUMN](AD_REPORTVIEW_COL) | `org.adempiere.base/src/org/compiere/model/X_AD_ReportView_Col.java:221` |
+| **Function Font** | Function row Font | [AD_PRINTTABLEFORMAT.FUNCT_PRINTFONT_ID](AD_PRINTTABLEFORMAT) | `org.adempiere.base/src/org/compiere/model/X_AD_PrintTableFormat.java:344` |
+| **Function Prefix** | Data sent before the function | [AD_LABELPRINTERFUNCTION.FUNCTIONPREFIX](AD_LABELPRINTERFUNCTION) | `org.adempiere.base/src/org/compiere/model/X_AD_LabelPrinterFunction.java:201` |
+| **Function Suffix** | Data sent after the function | [AD_LABELPRINTERFUNCTION.FUNCTIONSUFFIX](AD_LABELPRINTERFUNCTION) | `org.adempiere.base/src/org/compiere/model/X_AD_LabelPrinterFunction.java:217` |
+| **Fund Restriction** | Restriction of Funds | [GL_FUNDRESTRICTION.GL_FUNDRESTRICTION_ID](GL_FUNDRESTRICTION) | `org.adempiere.base/src/org/compiere/model/X_GL_FundRestriction.java:164` |
+| **Funding Mode Account** | Funding Mode Account | [A_FUNDINGMODE_ACCT.A_FUNDINGMODE_ACCT](A_FUNDINGMODE_ACCT) | `org.adempiere.base/src/org/compiere/model/X_A_FundingMode_Acct.java:121` |
+| **Future Cost Price** | Future Cost Price | [M_COST.FUTURECOSTPRICE](M_COST) | `org.adempiere.base/src/org/compiere/model/X_M_Cost.java:316` |
+| **Future Cost Price Lower Level** | Future Cost Price Lower Level | [M_COST.FUTURECOSTPRICELL](M_COST) | `org.adempiere.base/src/org/compiere/model/X_M_Cost.java:334` |
+| **Future Day Shipment** | Future Day Shipment | [M_PACKAGE.ISFUTUREDAYSHIPMENT](M_PACKAGE), [M_SHIPPINGTRANSACTION.ISFUTUREDAYSHIPMENT](M_SHIPPINGTRANSACTION) | `org.adempiere.base/src/org/compiere/model/X_M_Package.java:985` |
+| **Future Days** | Number of days to be able to post to a future date (based on system date) | [C_ACCTSCHEMA.PERIOD_OPENFUTURE](C_ACCTSCHEMA) | `org.adempiere.base/src/org/compiere/model/X_C_AcctSchema.java:804` |

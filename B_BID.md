@@ -1,0 +1,92 @@
+<!-- ekos-docs:managed -->
+# B_BID
+
+Area [B](Area-B) · class **business** (proposed) · read from database `idempiere-db` (owner `ADEMPIERE`) · 0 row(s) when profiled
+
+Application model: `org.compiere.model.X_B_Bid`, access level 3 - Client - Org.
+
+## Columns
+
+| column | type | key | not null | business name | references (code) | nulls | distinct |
+|---|---|---|---|---|---|---|---|
+| `B_BID_ID` | NUMBER(10,0) | PK | yes | Bid |  | 0 | 0 |
+| `AD_CLIENT_ID` | NUMBER(10,0) |  | yes | Tenant |  | 0 | 0 |
+| `AD_ORG_ID` | NUMBER(10,0) |  | yes | Organization |  | 0 | 0 |
+| `ISACTIVE` | CHAR(1) |  | yes | Active |  | 0 | 0 |
+| `CREATED` | DATE |  | yes | Created |  | 0 | 0 |
+| `CREATEDBY` | NUMBER(10,0) |  | yes | Created By |  | 0 | 0 |
+| `UPDATED` | DATE |  | yes | Updated |  | 0 | 0 |
+| `UPDATEDBY` | NUMBER(10,0) |  | yes | Updated By |  | 0 | 0 |
+| `NAME` | VARCHAR2(60 CHAR) |  | yes | Name |  | 0 | 0 |
+| `B_TOPIC_ID` | NUMBER(10,0) |  | yes | Topic | [B_TOPIC](B_TOPIC) | 0 | 0 |
+| `AD_USER_ID` | NUMBER(10,0) |  | yes | User/Contact | [AD_USER](AD_USER) | 0 | 0 |
+| `ISWILLINGTOCOMMIT` | CHAR(1) |  | yes | Willing to commit |  | 0 | 0 |
+| `B_BUYERFUNDS_ID` | NUMBER(10,0) |  | yes | Buyer Funds | [B_BUYERFUNDS](B_BUYERFUNDS) | 0 | 0 |
+| `TEXTMSG` | VARCHAR2(2000 CHAR) |  |  | Text Message |  | 0 | 0 |
+| `PRIVATENOTE` | VARCHAR2(2000 CHAR) |  |  | Private Note |  | 0 | 0 |
+| `B_BID_UU` | VARCHAR2(36 CHAR) |  |  | B_Bid_UU |  | 0 | 0 |
+
+*references (code)* is the table the application model's code says a column points to; *Foreign keys* below are the constraints the database declares. Counts come from the profile; no value is ever shown.
+
+## Check constraints
+
+| name | expression |
+|---|---|
+| `SYS_C0021230` | `IsActive in ('Y','N')` |
+| `SYS_C0021232` | `IsWillingToCommit in ('Y','N')` |
+
+## Foreign keys
+
+**References**
+
+| table | columns | on delete |
+|---|---|---|
+| [AD_USER](AD_USER) | B_BID.AD_USER_ID → AD_USER.AD_USER_ID | NO ACTION |
+| [B_BUYER](B_BUYER) | B_BID.AD_USER_ID → B_BUYER.AD_USER_ID | NO ACTION |
+| [B_BUYERFUNDS](B_BUYERFUNDS) | B_BID.B_BUYERFUNDS_ID → B_BUYERFUNDS.B_BUYERFUNDS_ID | NO ACTION |
+| [B_TOPIC](B_TOPIC) | B_BID.B_TOPIC_ID → B_TOPIC.B_TOPIC_ID | NO ACTION |
+
+**Referenced by**
+
+_None._
+
+```mermaid
+erDiagram
+  AD_USER ||--o{ B_BID : ""
+  B_BUYER ||--o{ B_BID : ""
+  B_BUYERFUNDS ||--o{ B_BID : ""
+  B_TOPIC ||--o{ B_BID : ""
+```
+
+## Write behaviour
+
+- updates: **po_only**
+- deletes: **deleted_by_users**
+- change log: **recorded**
+- evidence: 1 citation(s)
+
+## Schema history
+
+24 change(s); the latest:
+
+| applied | release | operation | column | tickets |
+|---|---|---|---|---|
+| 2023-04-09T15:47 | iD11 | `add_constraint` |  | IDEMPIERE-5567 |
+| 2023-04-09T15:47 | iD11 | `add_constraint` |  | IDEMPIERE-5567 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2020-08-04T01:00 | i7.1z | `drop_column` | tmp_col_4_tmp | IDEMPIERE-3862 |
+| 2020-08-04T01:00 | i7.1z | `modify_column` | NAME | IDEMPIERE-3862 |
+| 2020-08-04T01:00 | i7.1z | `modify_column` | NAME | IDEMPIERE-3862 |
+| 2020-08-04T01:00 | i7.1z | `modify_column` | B_BID_UU | IDEMPIERE-3862 |
+| 2020-08-04T01:00 | i7.1z | `add_column` | tmp_col_4_tmp | IDEMPIERE-3862 |
+
+## Notes
+
+_Business notes about this table._

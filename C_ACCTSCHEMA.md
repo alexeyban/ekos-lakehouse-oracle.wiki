@@ -1,0 +1,226 @@
+<!-- ekos-docs:managed -->
+# C_ACCTSCHEMA
+
+Area [C](Area-C) · class **business** (proposed) · read from database `idempiere-db` (owner `ADEMPIERE`) · 2 row(s) when profiled
+
+Application model: `org.compiere.model.X_C_AcctSchema`, access level 2 - Client.
+
+## Columns
+
+| column | type | key | not null | business name | references (code) | nulls | distinct |
+|---|---|---|---|---|---|---|---|
+| `C_ACCTSCHEMA_ID` | NUMBER(10,0) | PK | yes | Accounting Schema |  | 0 | 2 |
+| `AD_CLIENT_ID` | NUMBER(10,0) |  | yes | Tenant |  | 0 | 1 |
+| `AD_ORG_ID` | NUMBER(10,0) |  | yes | Organization |  | 0 | 1 |
+| `ISACTIVE` | CHAR(1) |  | yes | Active |  | 0 | 1 |
+| `CREATED` | DATE |  | yes | Created |  | 0 | 2 |
+| `CREATEDBY` | NUMBER(10,0) |  | yes | Created By |  | 0 | 2 |
+| `UPDATED` | DATE |  | yes | Updated |  | 0 | 2 |
+| `UPDATEDBY` | NUMBER(10,0) |  | yes | Updated By |  | 0 | 1 |
+| `NAME` | VARCHAR2(60 CHAR) |  | yes | Name |  | 0 | 2 |
+| `DESCRIPTION` | VARCHAR2(255 CHAR) |  |  | Description |  | 2 | 0 |
+| `GAAP` | CHAR(2) |  | yes | GAAP |  | 0 | 1 |
+| `ISACCRUAL` | CHAR(1) |  | yes | Accrual |  | 0 | 1 |
+| `COSTINGMETHOD` | CHAR(1) |  | yes | Costing Method |  | 0 | 1 |
+| `C_CURRENCY_ID` | NUMBER(10,0) |  | yes | Currency | [C_CURRENCY](C_CURRENCY) | 0 | 2 |
+| `AUTOPERIODCONTROL` | CHAR(1) |  | yes | Automatic Period Control |  | 0 | 1 |
+| `C_PERIOD_ID` | NUMBER(10,0) |  |  | Period | [C_PERIOD](C_PERIOD) | 0 | 1 |
+| `PERIOD_OPENHISTORY` | NUMBER(10,0) |  |  | History Days |  | 0 | 1 |
+| `PERIOD_OPENFUTURE` | NUMBER(10,0) |  |  | Future Days |  | 0 | 1 |
+| `SEPARATOR` | CHAR(1) |  | yes | Element Separator |  | 0 | 1 |
+| `HASALIAS` | CHAR(1) |  | yes | Use Account Alias |  | 0 | 1 |
+| `HASCOMBINATION` | CHAR(1) |  | yes | Use Account Combination Control |  | 0 | 1 |
+| `ISTRADEDISCOUNTPOSTED` | CHAR(1) |  | yes | Post Trade Discount |  | 0 | 1 |
+| `ISDISCOUNTCORRECTSTAX` | CHAR(1) |  | yes | Correct tax for Discounts/Charges |  | 0 | 1 |
+| `M_COSTTYPE_ID` | NUMBER(10,0) |  |  | Cost Type | [M_COSTTYPE](M_COSTTYPE) | 0 | 1 |
+| `COSTINGLEVEL` | CHAR(1) |  | yes | Costing Level |  | 0 | 1 |
+| `ISADJUSTCOGS` | CHAR(1) |  | yes | Adjust COGS |  | 0 | 2 |
+| `AD_ORGONLY_ID` | NUMBER(10,0) |  |  | Only Organization |  | 2 | 0 |
+| `ISPOSTSERVICES` | CHAR(1) |  | yes | Post Services Separately |  | 0 | 1 |
+| `ISEXPLICITCOSTADJUSTMENT` | CHAR(1) |  | yes | Explicit Cost Adjustment |  | 0 | 1 |
+| `COMMITMENTTYPE` | CHAR(1) |  | yes | Commitment Type |  | 0 | 1 |
+| `PROCESSING` | CHAR(1) |  |  | Process Now |  | 1 | 1 |
+| `TAXCORRECTIONTYPE` | CHAR(1) |  |  | Tax Correction |  | 0 | 2 |
+| `ISALLOWNEGATIVEPOSTING` | CHAR(1) |  |  | Allow Negative Posting |  | 0 | 1 |
+| `ISPOSTIFCLEARINGEQUAL` | CHAR(1) |  |  | Post if Clearing Equal |  | 0 | 1 |
+| `C_ACCTSCHEMA_UU` | VARCHAR2(36 CHAR) |  |  | C_AcctSchema_UU |  | 0 | 2 |
+
+*references (code)* is the table the application model's code says a column points to; *Foreign keys* below are the constraints the database declares. Counts come from the profile; no value is ever shown.
+
+## Check constraints
+
+| name | expression |
+|---|---|
+| `SYS_C0021712` | `AutoPeriodControl in ('Y','N')` |
+| `SYS_C0021713` | `IsAccrual in ('Y','N')` |
+| `SYS_C0021714` | `HasCombination in ('Y','N')` |
+| `SYS_C0021715` | `IsDiscountCorrectsTax in ('Y','N')` |
+| `SYS_C0021716` | `IsPostIfClearingEqual IN ('Y','N')` |
+| `SYS_C0021717` | `IsTradeDiscountPosted in ('Y','N')` |
+| `SYS_C0021719` | `isallownegativeposting IN ('Y','N')` |
+| `SYS_C0021720` | `HasAlias in ('Y','N')` |
+| `SYS_C0021722` | `IsActive in ('Y','N')` |
+
+## Foreign keys
+
+**References**
+
+| table | columns | on delete |
+|---|---|---|
+| [AD_CLIENT](AD_CLIENT) | C_ACCTSCHEMA.AD_CLIENT_ID → AD_CLIENT.AD_CLIENT_ID | NO ACTION |
+| [AD_ORG](AD_ORG) | C_ACCTSCHEMA.AD_ORGONLY_ID → AD_ORG.AD_ORG_ID | NO ACTION |
+| [C_CURRENCY](C_CURRENCY) | C_ACCTSCHEMA.C_CURRENCY_ID → C_CURRENCY.C_CURRENCY_ID | NO ACTION |
+| [C_PERIOD](C_PERIOD) | C_ACCTSCHEMA.C_PERIOD_ID → C_PERIOD.C_PERIOD_ID | NO ACTION |
+| [M_COSTTYPE](M_COSTTYPE) | C_ACCTSCHEMA.M_COSTTYPE_ID → M_COSTTYPE.M_COSTTYPE_ID | NO ACTION |
+
+**Referenced by**
+
+| table | columns | on delete |
+|---|---|---|
+| [AD_CLIENTINFO](AD_CLIENTINFO) | AD_CLIENTINFO.C_ACCTSCHEMA1_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [A_ASSET_ACCT](A_ASSET_ACCT) | A_ASSET_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [A_ASSET_CHANGE](A_ASSET_CHANGE) | A_ASSET_CHANGE.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [A_ASSET_CHANGE_AMT](A_ASSET_CHANGE_AMT) | A_ASSET_CHANGE_AMT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [A_ASSET_GROUP_ACCT](A_ASSET_GROUP_ACCT) | A_ASSET_GROUP_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [A_ASSET_REVAL_ENTRY](A_ASSET_REVAL_ENTRY) | A_ASSET_REVAL_ENTRY.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [A_ASSET_TRANSFER](A_ASSET_TRANSFER) | A_ASSET_TRANSFER.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [A_DEPRECIATION_ENTRY](A_DEPRECIATION_ENTRY) | A_DEPRECIATION_ENTRY.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [A_DEPRECIATION_EXP](A_DEPRECIATION_EXP) | A_DEPRECIATION_EXP.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [A_DEPRECIATION_WORKFILE](A_DEPRECIATION_WORKFILE) | A_DEPRECIATION_WORKFILE.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [A_FUNDINGMODE_ACCT](A_FUNDINGMODE_ACCT) | A_FUNDINGMODE_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [C_ACCTPROCESSOR](C_ACCTPROCESSOR) | C_ACCTPROCESSOR.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [C_ACCTSCHEMA_DEFAULT](C_ACCTSCHEMA_DEFAULT) | C_ACCTSCHEMA_DEFAULT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_ACCTSCHEMA_ELEMENT](C_ACCTSCHEMA_ELEMENT) | C_ACCTSCHEMA_ELEMENT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_ACCTSCHEMA_GL](C_ACCTSCHEMA_GL) | C_ACCTSCHEMA_GL.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_BANKACCOUNT_ACCT](C_BANKACCOUNT_ACCT) | C_BANKACCOUNT_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_BP_CUSTOMER_ACCT](C_BP_CUSTOMER_ACCT) | C_BP_CUSTOMER_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_BP_EMPLOYEE_ACCT](C_BP_EMPLOYEE_ACCT) | C_BP_EMPLOYEE_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_BP_GROUP_ACCT](C_BP_GROUP_ACCT) | C_BP_GROUP_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_BP_VENDOR_ACCT](C_BP_VENDOR_ACCT) | C_BP_VENDOR_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_CASHBOOK_ACCT](C_CASHBOOK_ACCT) | C_CASHBOOK_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_CHARGE_ACCT](C_CHARGE_ACCT) | C_CHARGE_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_CURRENCY_ACCT](C_CURRENCY_ACCT) | C_CURRENCY_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_INTERORG_ACCT](C_INTERORG_ACCT) | C_INTERORG_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_PROJECT_ACCT](C_PROJECT_ACCT) | C_PROJECT_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_REVENUERECOGNITION_PLAN](C_REVENUERECOGNITION_PLAN) | C_REVENUERECOGNITION_PLAN.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [C_TAXDECLARATIONACCT](C_TAXDECLARATIONACCT) | C_TAXDECLARATIONACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_TAX_ACCT](C_TAX_ACCT) | C_TAX_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_VALIDCOMBINATION](C_VALIDCOMBINATION) | C_VALIDCOMBINATION.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [C_WITHHOLDING_ACCT](C_WITHHOLDING_ACCT) | C_WITHHOLDING_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [FACT_ACCT](FACT_ACCT) | FACT_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [FACT_ACCT_SUMMARY](FACT_ACCT_SUMMARY) | FACT_ACCT_SUMMARY.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [GL_BUDGETCONTROL](GL_BUDGETCONTROL) | GL_BUDGETCONTROL.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [GL_DISTRIBUTION](GL_DISTRIBUTION) | GL_DISTRIBUTION.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [GL_FUND](GL_FUND) | GL_FUND.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [GL_JOURNAL](GL_JOURNAL) | GL_JOURNAL.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [GL_JOURNALGENERATOR](GL_JOURNALGENERATOR) | GL_JOURNALGENERATOR.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [HR_CONCEPT_ACCT](HR_CONCEPT_ACCT) | HR_CONCEPT_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| `I_ASSET` | I_ASSET.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| `I_FAJOURNAL` | I_FAJOURNAL.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| `I_FIXEDASSET` | I_FIXEDASSET.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| `I_GLJOURNAL` | I_GLJOURNAL.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | SET NULL |
+| [M_COST](M_COST) | M_COST.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [M_COSTDETAIL](M_COSTDETAIL) | M_COSTDETAIL.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [M_COSTQUEUE](M_COSTQUEUE) | M_COSTQUEUE.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [M_PRODUCT_ACCT](M_PRODUCT_ACCT) | M_PRODUCT_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [M_PRODUCT_CATEGORY_ACCT](M_PRODUCT_CATEGORY_ACCT) | M_PRODUCT_CATEGORY_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [M_WAREHOUSE_ACCT](M_WAREHOUSE_ACCT) | M_WAREHOUSE_ACCT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | CASCADE |
+| [PA_RATIO](PA_RATIO) | PA_RATIO.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [PA_REPORT](PA_REPORT) | PA_REPORT.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+| [PP_ORDER_COST](PP_ORDER_COST) | PP_ORDER_COST.C_ACCTSCHEMA_ID → C_ACCTSCHEMA.C_ACCTSCHEMA_ID | NO ACTION |
+
+```mermaid
+erDiagram
+  AD_CLIENT ||--o{ C_ACCTSCHEMA : ""
+  AD_ORG ||--o{ C_ACCTSCHEMA : ""
+  C_ACCTSCHEMA ||--o{ AD_CLIENTINFO : ""
+  C_ACCTSCHEMA ||--o{ A_ASSET_ACCT : ""
+  C_ACCTSCHEMA ||--o{ A_ASSET_CHANGE : ""
+  C_ACCTSCHEMA ||--o{ A_ASSET_CHANGE_AMT : ""
+  C_ACCTSCHEMA ||--o{ A_ASSET_GROUP_ACCT : ""
+  C_ACCTSCHEMA ||--o{ A_ASSET_REVAL_ENTRY : ""
+  C_ACCTSCHEMA ||--o{ A_ASSET_TRANSFER : ""
+  C_ACCTSCHEMA ||--o{ A_DEPRECIATION_ENTRY : ""
+  C_ACCTSCHEMA ||--o{ A_DEPRECIATION_EXP : ""
+  C_ACCTSCHEMA ||--o{ A_DEPRECIATION_WORKFILE : ""
+  C_ACCTSCHEMA ||--o{ A_FUNDINGMODE_ACCT : ""
+  C_ACCTSCHEMA ||--o{ C_ACCTPROCESSOR : ""
+  C_ACCTSCHEMA ||--o{ C_ACCTSCHEMA_DEFAULT : ""
+  C_ACCTSCHEMA ||--o{ C_ACCTSCHEMA_ELEMENT : ""
+  C_ACCTSCHEMA ||--o{ C_ACCTSCHEMA_GL : ""
+  C_ACCTSCHEMA ||--o{ C_BANKACCOUNT_ACCT : ""
+  C_ACCTSCHEMA ||--o{ C_BP_CUSTOMER_ACCT : ""
+  C_ACCTSCHEMA ||--o{ C_BP_EMPLOYEE_ACCT : ""
+  C_ACCTSCHEMA ||--o{ C_BP_GROUP_ACCT : ""
+  C_ACCTSCHEMA ||--o{ C_BP_VENDOR_ACCT : ""
+  C_ACCTSCHEMA ||--o{ C_CASHBOOK_ACCT : ""
+  C_ACCTSCHEMA ||--o{ C_CHARGE_ACCT : ""
+  C_ACCTSCHEMA ||--o{ C_CURRENCY_ACCT : ""
+  C_ACCTSCHEMA ||--o{ C_INTERORG_ACCT : ""
+  C_ACCTSCHEMA ||--o{ C_PROJECT_ACCT : ""
+  C_CURRENCY ||--o{ C_ACCTSCHEMA : ""
+  C_PERIOD ||--o{ C_ACCTSCHEMA : ""
+```
+
+27 more neighbour(s) not drawn.
+
+## Write behaviour
+
+- updates: **raw_sql_skips_updated**
+- deletes: **deleted_by_users**
+- change log: **recorded**
+- evidence: 3 citation(s)
+
+## Read by
+
+| kind | name |
+|---|---|
+| Procedure | [IsMemberOfAcctSchema](IsMemberOfAcctSchema()) |
+| Procedure | [currencyBase](currencyBase()) |
+| Procedure | [currencyConvertInvoice](currencyConvertInvoice()) |
+| Procedure | [currencyConvertPayment](currencyConvertPayment()) |
+| Procedure | [ismemberofacctschema](IsMemberOfAcctSchema()) |
+| Procedure | [paymentTermDiscount](paymentTermDiscount()) |
+| Procedure | [paymenttermDiscount](paymentTermDiscount()) |
+| View | `RV_COST` |
+| View | `RV_COSTDETAIL` |
+| View | `RV_COSTSUMMARY` |
+| View | `rv_cost` |
+| View | `rv_costdetail` |
+| View | `rv_costsummary` |
+
+## Schema history
+
+32 change(s); the latest:
+
+| applied | release | operation | column | tickets |
+|---|---|---|---|---|
+| 2024-09-24T18:18 | iD13 | `add_column` | StartDate | IDEMPIERE-6254 |
+| 2024-09-24T18:18 | iD13 | `add_column` | EndDate | IDEMPIERE-6254 |
+| 2024-09-24T18:18 | iD13 | `add_column` | EndDate | IDEMPIERE-6254 |
+| 2024-09-24T18:18 | iD13 | `add_column` | StartDate | IDEMPIERE-6254 |
+| 2024-09-03T14:11 | iD12 | `add_column` | BackDateDay | IDEMPIERE-6203 |
+| 2024-09-03T14:11 | iD12 | `add_column` | BackDateDay | IDEMPIERE-6203 |
+| 2023-04-09T15:47 | iD11 | `add_constraint` |  | IDEMPIERE-5567 |
+| 2023-04-09T15:47 | iD11 | `add_constraint` |  | IDEMPIERE-5567 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+
+## Open conflicts
+
+| type | attribute | explanation |
+|---|---|---|
+| `model_column_missing` | `columns.BackDateDay` | unexplained |
+| `model_column_missing` | `columns.EndDate` | unexplained |
+| `mandatory_but_nullable` | `columns.M_CostType_ID.nullable` | unexplained |
+| `model_column_missing` | `columns.StartDate` | unexplained |
+| `mandatory_but_nullable` | `columns.TaxCorrectionType.nullable` | unexplained |
+
+## Notes
+
+_Business notes about this table._

@@ -1,0 +1,25 @@
+<!-- ekos-docs:managed -->
+# Area WS
+
+7 table(s), 7 in scope.
+
+```mermaid
+erDiagram
+  WS_WEBSERVICE ||--o{ WS_WEBSERVICEMETHOD : ""
+  WS_WEBSERVICE ||--o{ WS_WEBSERVICETYPE : ""
+  WS_WEBSERVICEMETHOD ||--o{ WS_WEBSERVICETYPE : ""
+  WS_WEBSERVICETYPE ||--o{ WS_WEBSERVICEFIELDINPUT : ""
+  WS_WEBSERVICETYPE ||--o{ WS_WEBSERVICEFIELDOUTPUT : ""
+  WS_WEBSERVICETYPE ||--o{ WS_WEBSERVICETYPEACCESS : ""
+  WS_WEBSERVICETYPE ||--o{ WS_WEBSERVICE_PARA : ""
+```
+
+| table | class | scope | rows | description |
+|---|---|---|---|---|
+| [WS_WEBSERVICE](WS_WEBSERVICE) | business | in | 2 |  |
+| [WS_WEBSERVICEFIELDINPUT](WS_WEBSERVICEFIELDINPUT) | business | in | 45 |  |
+| [WS_WEBSERVICEFIELDOUTPUT](WS_WEBSERVICEFIELDOUTPUT) | business | in | 8 |  |
+| [WS_WEBSERVICEMETHOD](WS_WEBSERVICEMETHOD) | business | in | 9 |  |
+| [WS_WEBSERVICETYPE](WS_WEBSERVICETYPE) | business | in | 16 |  |
+| [WS_WEBSERVICETYPEACCESS](WS_WEBSERVICETYPEACCESS) | business | in | 16 |  |
+| [WS_WEBSERVICE_PARA](WS_WEBSERVICE_PARA) | business | in | 46 |  |

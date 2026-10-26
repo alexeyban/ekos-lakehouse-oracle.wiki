@@ -1,0 +1,46 @@
+<!-- ekos-docs:managed -->
+# Glossary Q
+
+| term | description | columns | stated in |
+|---|---|---|---|
+| **QC Pass** | QC Pass | [M_QUALITYTESTRESULT.ISQCPASS](M_QUALITYTESTRESULT) | `org.adempiere.base/src/org/compiere/model/X_M_QualityTestResult.java:159` |
+| **QM Specification Line** | QM Specification Line | [QM_SPECIFICATIONLINE.QM_SPECIFICATIONLINE_ID](QM_SPECIFICATIONLINE) | `org.adempiere.base/src/org/eevolution/model/X_QM_SpecificationLine.java:209` |
+| **QM_SpecificationLine_UU** | QM_SpecificationLine_UU | [QM_SPECIFICATIONLINE.QM_SPECIFICATIONLINE_UU](QM_SPECIFICATIONLINE) | `org.adempiere.base/src/org/eevolution/model/X_QM_SpecificationLine.java:230` |
+| **QM_Specification_UU** | QM_Specification_UU | [QM_SPECIFICATION.QM_SPECIFICATION_UU](QM_SPECIFICATION) | `org.adempiere.base/src/org/eevolution/model/X_QM_Specification.java:285` |
+| **QWERTY Sequence** | Length of QWERTY sequences to validate | [AD_PASSWORDRULE.QWERTYSEQUENCE](AD_PASSWORDRULE) | `org.adempiere.base/src/org/compiere/model/X_AD_PasswordRule.java:479` |
+| **Qty** | Qty | [TEST.T_QTY](TEST) | `org.adempiere.base/src/org/compiere/model/X_Test.java:656` |
+| **Qty Batch** | Qty Batch | [PP_ORDER.QTYBATCHS](PP_ORDER) | `org.adempiere.base/src/org/eevolution/model/X_PP_Order.java:1394` |
+| **Qty Batch Size** | Qty Batch Size | [AD_WORKFLOW.QTYBATCHSIZE](AD_WORKFLOW), [M_REPLENISH.QTYBATCHSIZE](M_REPLENISH), [PP_ORDER.QTYBATCHSIZE](PP_ORDER), [PP_ORDER_WORKFLOW.QTYBATCHSIZE](PP_ORDER_WORKFLOW) | `org.adempiere.base/src/org/compiere/model/X_AD_Workflow.java:791` |
+| **Qty Csv** | Qty Csv | [M_INVENTORYLINE.QTYCSV](M_INVENTORYLINE) | `org.adempiere.base/src/org/compiere/model/X_M_InventoryLine.java:593` |
+| **Qty In Transit** | Qty In Transit | [DD_ORDERLINE.QTYINTRANSIT](DD_ORDERLINE) | `org.adempiere.base/src/org/eevolution/model/X_DD_OrderLine.java:845` |
+| **Qty Post** | Qty Post | [PP_ORDER_BOMLINE.QTYPOST](PP_ORDER_BOMLINE) | `org.adempiere.base/src/org/eevolution/model/X_PP_Order_BOMLine.java:846` |
+| **Qty Reject** | Qty Reject | [PP_COST_COLLECTOR.QTYREJECT](PP_COST_COLLECTOR), [PP_ORDER.QTYREJECT](PP_ORDER), [PP_ORDER_BOMLINE.QTYREJECT](PP_ORDER_BOMLINE), [PP_ORDER_NODE.QTYREJECT](PP_ORDER_NODE) | `org.adempiere.base/src/org/eevolution/model/X_PP_Cost_Collector.java:1033` |
+| **Qty Required** | Qty Required | [PP_ORDER_BOMLINE.QTYREQUIERED](PP_ORDER_BOMLINE), [PP_ORDER_NODE.QTYREQUIERED](PP_ORDER_NODE) | `org.adempiere.base/src/org/eevolution/model/X_PP_Order_BOMLine.java:882` |
+| **Qty. Split** | Qty. Split | [A_ASSET_SPLIT.A_QTY_SPLIT](A_ASSET_SPLIT) | `org.adempiere.base/src/org/compiere/model/X_A_Asset_Split.java:405` |
+| **Quality Rating** | Method for rating vendors | [C_BPARTNER_PRODUCT.QUALITYRATING](C_BPARTNER_PRODUCT), [M_PRODUCT_PO.QUALITYRATING](M_PRODUCT_PO) | `org.adempiere.base/src/org/compiere/model/X_C_BPartner_Product.java:256` |
+| **Quality Specification** | Quality Specification | [QM_SPECIFICATION.QM_SPECIFICATION_ID](QM_SPECIFICATION), [QM_SPECIFICATIONLINE.QM_SPECIFICATION_ID](QM_SPECIFICATIONLINE) | `org.adempiere.base/src/org/eevolution/model/X_QM_Specification.java:264` |
+| **Quality Test** | Quality Test | [M_PRODUCT_QUALITYTEST.M_QUALITYTEST_ID](M_PRODUCT_QUALITYTEST), [M_QUALITYTEST.M_QUALITYTEST_ID](M_QUALITYTEST), [M_QUALITYTESTRESULT.M_QUALITYTEST_ID](M_QUALITYTESTRESULT) | `org.adempiere.base/src/org/compiere/model/X_M_Product_QualityTest.java:206` |
+| **Quality Test Result** | Quality Test Result | [M_QUALITYTESTRESULT.M_QUALITYTESTRESULT_ID](M_QUALITYTESTRESULT) | `org.adempiere.base/src/org/compiere/model/X_M_QualityTestResult.java:210` |
+| **Quantity** | Quantity | [A_ASSET.QTY](A_ASSET), [C_CASHPLANLINE.QTYENTERED](C_CASHPLANLINE), [C_DUNNINGRUNENTRY.QTY](C_DUNNINGRUNENTRY), [C_INVOICEBATCHLINE.QTYENTERED](C_INVOICEBATCHLINE), [C_INVOICELINE.QTYENTERED](C_INVOICELINE), [C_LANDEDCOST.QTY](C_LANDEDCOST), [C_LANDEDCOSTALLOCATION.QTY](C_LANDEDCOSTALLOCATION), [C_ORDERLANDEDCOSTALLOCATION.QTY](C_ORDERLANDEDCOSTALLOCATION), [C_ORDERLINE.QTYENTERED](C_ORDERLINE), [C_PAYSELECTIONCHECK.QTY](C_PAYSELECTIONCHECK), and 34 more | `org.adempiere.base/src/org/compiere/model/X_A_Asset.java:1309` |
+| **Quantity Assay** | Indicated the Quantity Assay to use into Quality Order | [PP_ORDER.ASSAY](PP_ORDER), [PP_ORDER_BOMLINE.ASSAY](PP_ORDER_BOMLINE), [PP_PRODUCT_BOMLINE.ASSAY](PP_PRODUCT_BOMLINE) | `org.adempiere.base/src/org/eevolution/model/X_PP_Order.java:326` |
+| **Quantity Invoiced** | Invoiced Quantity | [C_INVOICELINE.QTYINVOICED](C_INVOICELINE), [C_ORDERLINE.QTYINVOICED](C_ORDERLINE), [C_PROJECT.INVOICEDQTY](C_PROJECT), [C_PROJECTLINE.INVOICEDQTY](C_PROJECTLINE), [C_SERVICELEVEL.SERVICELEVELINVOICED](C_SERVICELEVEL), [M_RMALINE.QTYINVOICED](M_RMALINE), [R_REQUEST.QTYINVOICED](R_REQUEST), [R_REQUESTACTION.QTYINVOICED](R_REQUESTACTION), [R_REQUESTUPDATE.QTYINVOICED](R_REQUESTUPDATE), [S_TIMEEXPENSELINE.QTYINVOICED](S_TIMEEXPENSELINE) | `org.adempiere.base/src/org/compiere/model/X_C_InvoiceLine.java:1155` |
+| **Quantity Plan** | Planned Quantity | [R_REQUEST.QTYPLAN](R_REQUEST), [R_REQUESTACTION.QTYPLAN](R_REQUESTACTION) | `org.adempiere.base/src/org/compiere/model/X_R_Request.java:1179` |
+| **Quantity Provided** | Quantity of service or product provided | [C_SERVICELEVEL.SERVICELEVELPROVIDED](C_SERVICELEVEL), [C_SERVICELEVELLINE.SERVICELEVELPROVIDED](C_SERVICELEVELLINE) | `org.adempiere.base/src/org/compiere/model/X_C_ServiceLevel.java:308` |
+| **Quantity Reimbursed** | The reimbursed quantity | [S_TIMEEXPENSELINE.QTYREIMBURSED](S_TIMEEXPENSELINE) | `org.adempiere.base/src/org/compiere/model/X_S_TimeExpenseLine.java:757` |
+| **Quantity Used** | Quantity Used | [M_PRODUCTIONLINE.QTYUSED](M_PRODUCTIONLINE), [R_REQUEST.QTYSPENT](R_REQUEST), [R_REQUESTACTION.QTYSPENT](R_REQUESTACTION), [R_REQUESTUPDATE.QTYSPENT](R_REQUESTUPDATE) | `org.adempiere.base/src/org/compiere/model/X_M_ProductionLine.java:506` |
+| **Quantity based** | Trade discount break level based on Quantity (not value) | [M_DISCOUNTSCHEMA.ISQUANTITYBASED](M_DISCOUNTSCHEMA) | `org.adempiere.base/src/org/compiere/model/X_M_DiscountSchema.java:240` |
+| **Quantity book** | Book Quantity | [M_INVENTORYLINE.QTYBOOK](M_INVENTORYLINE) | `org.adempiere.base/src/org/compiere/model/X_M_InventoryLine.java:555` |
+| **Quantity count** | Counted Quantity | [M_INVENTORYLINE.QTYCOUNT](M_INVENTORYLINE) | `org.adempiere.base/src/org/compiere/model/X_M_InventoryLine.java:574` |
+| **Quantity in %** | Indicate the Quantity % use in this Formula | [PP_ORDER_BOMLINE.QTYBATCH](PP_ORDER_BOMLINE), [PP_PRODUCT_BOMLINE.QTYBATCH](PP_PRODUCT_BOMLINE) | `org.adempiere.base/src/org/eevolution/model/X_PP_Order_BOMLine.java:789` |
+| **Query** | SQL | [AD_PROCESS_PARA.QUERY](AD_PROCESS_PARA), [AD_SEARCHDEFINITION.QUERY](AD_SEARCHDEFINITION) | `org.adempiere.base/src/org/compiere/model/X_AD_Process_Para.java:765` |
+| **Query After Change** | Issues a query request after the user has made changes to the field | [AD_INFOCOLUMN.ISQUERYAFTERCHANGE](AD_INFOCOLUMN), [AD_USERDEF_INFO_COLUMN.ISQUERYAFTERCHANGE](AD_USERDEF_INFO_COLUMN) | `org.adempiere.base/src/org/compiere/model/X_AD_InfoColumn.java:691` |
+| **Query Criteria** | The column is also used as a query criteria | [AD_INFOCOLUMN.ISQUERYCRITERIA](AD_INFOCOLUMN), [AD_USERDEF_INFO_COLUMN.ISQUERYCRITERIA](AD_USERDEF_INFO_COLUMN) | `org.adempiere.base/src/org/compiere/model/X_AD_InfoColumn.java:714` |
+| **Query Function** | Database function for query | [AD_INFOCOLUMN.QUERYFUNCTION](AD_INFOCOLUMN), [AD_USERDEF_INFO_COLUMN.QUERYFUNCTION](AD_USERDEF_INFO_COLUMN) | `org.adempiere.base/src/org/compiere/model/X_AD_InfoColumn.java:837` |
+| **Query Operator** | Operator for database query | [AD_INFOCOLUMN.QUERYOPERATOR](AD_INFOCOLUMN), [AD_USERDEF_INFO_COLUMN.QUERYOPERATOR](AD_USERDEF_INFO_COLUMN) | `org.adempiere.base/src/org/compiere/model/X_AD_InfoColumn.java:871` |
+| **Queuing Time** | Queue time is the time a job waits at a work center before begin handled. | [AD_WF_NODE.QUEUINGTIME](AD_WF_NODE), [AD_WORKFLOW.QUEUINGTIME](AD_WORKFLOW), [PP_ORDER_NODE.QUEUINGTIME](PP_ORDER_NODE), [PP_ORDER_WORKFLOW.QUEUINGTIME](PP_ORDER_WORKFLOW), [S_RESOURCE.QUEUINGTIME](S_RESOURCE) | `org.adempiere.base/src/org/compiere/model/X_AD_WF_Node.java:1111` |
+| **Quick Entry** | Quick Entry | [AD_FIELD.ISQUICKENTRY](AD_FIELD) | `org.adempiere.base/src/org/compiere/model/X_AD_Field.java:970` |
+| **Quick Form** | Display in Quick Form | [AD_FIELD.ISQUICKFORM](AD_FIELD), [AD_TAB_CUSTOMIZATION.ISQUICKFORM](AD_TAB_CUSTOMIZATION) | `org.adempiere.base/src/org/compiere/model/X_AD_Field.java:992` |
+| **Quotation** | Quotation used for generating this order | [C_ORDER.QUOTATIONORDER_ID](C_ORDER) | `org.adempiere.base/src/org/compiere/model/X_C_Order.java:2269` |
+| **Quote All Quantities** | Suppliers are requested to provide responses for all quantities | [C_RFQ.ISQUOTEALLQTY](C_RFQ) | `org.adempiere.base/src/org/compiere/model/X_C_RfQ.java:581` |
+| **Quote Char** | Quote Char | [AD_IMPORTTEMPLATE.QUOTECHAR](AD_IMPORTTEMPLATE) | `org.adempiere.base/src/org/compiere/model/X_AD_ImportTemplate.java:354` |
+| **Quote Total Amt** | The response can have just the total amount for the RfQ | [C_RFQ.ISQUOTETOTALAMT](C_RFQ) | `org.adempiere.base/src/org/compiere/model/X_C_RfQ.java:604` |

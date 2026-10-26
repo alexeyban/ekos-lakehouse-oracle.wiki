@@ -1,0 +1,232 @@
+<!-- ekos-docs:managed -->
+# C_PROJECT
+
+Area [C](Area-C) · class **business** (proposed) · read from database `idempiere-db` (owner `ADEMPIERE`) · 2 row(s) when profiled
+
+Application model: `org.compiere.model.X_C_Project`, access level 3 - Client - Org.
+
+## Columns
+
+| column | type | key | not null | business name | references (code) | nulls | distinct |
+|---|---|---|---|---|---|---|---|
+| `C_PROJECT_ID` | NUMBER(10,0) | PK | yes | Project |  | 0 | 2 |
+| `AD_CLIENT_ID` | NUMBER(10,0) |  | yes | Tenant |  | 0 | 1 |
+| `AD_ORG_ID` | NUMBER(10,0) |  | yes | Organization |  | 0 | 1 |
+| `ISACTIVE` | CHAR(1) |  | yes | Active |  | 0 | 1 |
+| `CREATED` | DATE |  | yes | Created |  | 0 | 2 |
+| `CREATEDBY` | NUMBER(10,0) |  | yes | Created By |  | 0 | 2 |
+| `UPDATED` | DATE |  | yes | Updated |  | 0 | 2 |
+| `UPDATEDBY` | NUMBER(10,0) |  | yes | Updated By |  | 0 | 1 |
+| `VALUE` | VARCHAR2(40 CHAR) |  | yes | Search Key |  | 0 | 2 |
+| `NAME` | VARCHAR2(60 CHAR) |  | yes | Name |  | 0 | 2 |
+| `DESCRIPTION` | VARCHAR2(255 CHAR) |  |  | Description |  | 1 | 1 |
+| `NOTE` | VARCHAR2(2000 CHAR) |  |  | Note |  | 2 | 0 |
+| `ISSUMMARY` | CHAR(1) |  | yes | Summary Level |  | 0 | 1 |
+| `AD_USER_ID` | NUMBER(10,0) |  |  | User/Contact | [AD_USER](AD_USER) | 1 | 1 |
+| `C_BPARTNER_ID` | NUMBER(10,0) |  |  | Business Partner | [C_BPARTNER](C_BPARTNER) | 1 | 1 |
+| `C_BPARTNER_LOCATION_ID` | NUMBER(10,0) |  |  | Partner Location | [C_BPARTNER_LOCATION](C_BPARTNER_LOCATION) | 1 | 1 |
+| `POREFERENCE` | VARCHAR2(20 CHAR) |  |  | Order Reference |  | 2 | 0 |
+| `C_PAYMENTTERM_ID` | NUMBER(10,0) |  |  | Payment Term | [C_PAYMENTTERM](C_PAYMENTTERM) | 1 | 1 |
+| `C_CURRENCY_ID` | NUMBER(10,0) |  | yes | Currency | [C_CURRENCY](C_CURRENCY) | 0 | 1 |
+| `M_PRICELIST_VERSION_ID` | NUMBER(10,0) |  |  | Price List Version | [M_PRICELIST_VERSION](M_PRICELIST_VERSION) | 2 | 0 |
+| `C_CAMPAIGN_ID` | NUMBER(10,0) |  |  | Campaign | [C_CAMPAIGN](C_CAMPAIGN) | 2 | 0 |
+| `ISCOMMITMENT` | CHAR(1) |  | yes | Commitment |  | 0 | 1 |
+| `PLANNEDAMT` | NUMBER |  | yes | Planned Amount |  | 0 | 2 |
+| `PLANNEDQTY` | NUMBER |  | yes | Planned Quantity |  | 0 | 2 |
+| `PLANNEDMARGINAMT` | NUMBER |  | yes | Planned Margin |  | 0 | 1 |
+| `COMMITTEDAMT` | NUMBER |  | yes | Committed Amount |  | 0 | 1 |
+| `DATECONTRACT` | DATE |  |  | Contract Date |  | 1 | 1 |
+| `DATEFINISH` | DATE |  |  | Finish Date |  | 2 | 0 |
+| `GENERATETO` | CHAR(1) |  |  | Generate To |  | 1 | 1 |
+| `PROCESSED` | CHAR(1) |  | yes | Processed |  | 0 | 1 |
+| `SALESREP_ID` | NUMBER(10,0) |  |  | Sales Representative | [AD_USER](AD_USER) | 2 | 0 |
+| `COPYFROM` | CHAR(1) |  |  | Copy From |  | 2 | 0 |
+| `C_PROJECTTYPE_ID` | NUMBER(10,0) |  |  | Project Type |  | 1 | 1 |
+| `COMMITTEDQTY` | NUMBER |  | yes | Committed Quantity |  | 0 | 1 |
+| `INVOICEDAMT` | NUMBER |  | yes | Invoiced Amount |  | 0 | 1 |
+| `INVOICEDQTY` | NUMBER |  | yes | Quantity Invoiced |  | 0 | 1 |
+| `PROJECTBALANCEAMT` | NUMBER |  | yes | Project Balance |  | 0 | 1 |
+| `C_PHASE_ID` | NUMBER(10,0) |  |  | Standard Phase | [C_PHASE](C_PHASE) | 1 | 1 |
+| `ISCOMMITCEILING` | CHAR(1) |  | yes | Commitment is Ceiling |  | 0 | 1 |
+| `M_WAREHOUSE_ID` | NUMBER(10,0) |  |  | Warehouse | [M_WAREHOUSE](M_WAREHOUSE) | 2 | 0 |
+| `PROJECTCATEGORY` | CHAR(1) |  |  | Project Category |  | 0 | 1 |
+| `PROCESSING` | CHAR(1) |  |  | Process Now |  | 2 | 0 |
+| `C_BPARTNERSR_ID` | NUMBER(10,0) |  |  | BPartner (Agent) | [C_BPARTNER](C_BPARTNER) | 2 | 0 |
+| `PROJINVOICERULE` | CHAR(1) |  | yes | Invoice Rule |  | 0 | 1 |
+| `PROJECTLINELEVEL` | CHAR(1) |  | yes | Line Level |  | 0 | 1 |
+| `C_PROJECT_UU` | VARCHAR2(36 CHAR) |  |  | C_Project_UU |  | 0 | 2 |
+| `AD_ORGTRX_ID` | NUMBER(10,0) |  |  | Trx Organization |  | 2 | 0 |
+| `C_ACTIVITY_ID` | NUMBER(10,0) |  |  | Activity | [C_ACTIVITY](C_ACTIVITY) | 2 | 0 |
+
+*references (code)* is the table the application model's code says a column points to; *Foreign keys* below are the constraints the database declares. Counts come from the profile; no value is ever shown.
+
+## Check constraints
+
+| name | expression |
+|---|---|
+| `SYS_C0020204` | `IsActive in ('Y','N')` |
+| `SYS_C0020207` | `GenerateTo in ('Y','N')` |
+| `SYS_C0020208` | `IsCommitment in ('Y','N')` |
+| `SYS_C0020209` | `Processed in ('Y','N')` |
+
+## Foreign keys
+
+**References**
+
+| table | columns | on delete |
+|---|---|---|
+| [AD_CLIENT](AD_CLIENT) | C_PROJECT.AD_CLIENT_ID → AD_CLIENT.AD_CLIENT_ID | NO ACTION |
+| [AD_ORG](AD_ORG) | C_PROJECT.AD_ORGTRX_ID → AD_ORG.AD_ORG_ID | NO ACTION |
+| [AD_USER](AD_USER) | C_PROJECT.AD_USER_ID → AD_USER.AD_USER_ID | SET NULL |
+| [C_ACTIVITY](C_ACTIVITY) | C_PROJECT.C_ACTIVITY_ID → C_ACTIVITY.C_ACTIVITY_ID | NO ACTION |
+| [C_BPARTNER](C_BPARTNER) | C_PROJECT.C_BPARTNERSR_ID → C_BPARTNER.C_BPARTNER_ID | NO ACTION |
+| [C_BPARTNER_LOCATION](C_BPARTNER_LOCATION) | C_PROJECT.C_BPARTNER_LOCATION_ID → C_BPARTNER_LOCATION.C_BPARTNER_LOCATION_ID | NO ACTION |
+| [C_CAMPAIGN](C_CAMPAIGN) | C_PROJECT.C_CAMPAIGN_ID → C_CAMPAIGN.C_CAMPAIGN_ID | NO ACTION |
+| [C_CURRENCY](C_CURRENCY) | C_PROJECT.C_CURRENCY_ID → C_CURRENCY.C_CURRENCY_ID | NO ACTION |
+| [C_PAYMENTTERM](C_PAYMENTTERM) | C_PROJECT.C_PAYMENTTERM_ID → C_PAYMENTTERM.C_PAYMENTTERM_ID | NO ACTION |
+| [C_PHASE](C_PHASE) | C_PROJECT.C_PHASE_ID → C_PHASE.C_PHASE_ID | NO ACTION |
+| [C_PROJECTTYPE](C_PROJECTTYPE) | C_PROJECT.C_PROJECTTYPE_ID → C_PROJECTTYPE.C_PROJECTTYPE_ID | NO ACTION |
+| [M_PRICELIST_VERSION](M_PRICELIST_VERSION) | C_PROJECT.M_PRICELIST_VERSION_ID → M_PRICELIST_VERSION.M_PRICELIST_VERSION_ID | NO ACTION |
+| [M_WAREHOUSE](M_WAREHOUSE) | C_PROJECT.M_WAREHOUSE_ID → M_WAREHOUSE.M_WAREHOUSE_ID | NO ACTION |
+
+**Referenced by**
+
+| table | columns | on delete |
+|---|---|---|
+| [A_ASSET](A_ASSET) | A_ASSET.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [A_ASSET_ADDITION](A_ASSET_ADDITION) | A_ASSET_ADDITION.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_ACCTSCHEMA_ELEMENT](C_ACCTSCHEMA_ELEMENT) | C_ACCTSCHEMA_ELEMENT.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_CASH](C_CASH) | C_CASH.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_CASHPLAN](C_CASHPLAN) | C_CASHPLAN.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_CASHPLANLINE](C_CASHPLANLINE) | C_CASHPLANLINE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_INVOICE](C_INVOICE) | C_INVOICE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_INVOICEBATCHLINE](C_INVOICEBATCHLINE) | C_INVOICEBATCHLINE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_INVOICELINE](C_INVOICELINE) | C_INVOICELINE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_ORDER](C_ORDER) | C_ORDER.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_ORDERLINE](C_ORDERLINE) | C_ORDERLINE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_PAYMENT](C_PAYMENT) | C_PAYMENT.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_PAYMENTTRANSACTION](C_PAYMENTTRANSACTION) | C_PAYMENTTRANSACTION.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_PROJECTISSUE](C_PROJECTISSUE) | C_PROJECTISSUE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_PROJECTLINE](C_PROJECTLINE) | C_PROJECTLINE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | CASCADE |
+| [C_PROJECTPHASE](C_PROJECTPHASE) | C_PROJECTPHASE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_PROJECT_ACCT](C_PROJECT_ACCT) | C_PROJECT_ACCT.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | CASCADE |
+| [C_RECURRING](C_RECURRING) | C_RECURRING.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_RECURRING_RUN](C_RECURRING_RUN) | C_RECURRING_RUN.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [C_VALIDCOMBINATION](C_VALIDCOMBINATION) | C_VALIDCOMBINATION.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [DD_ORDER](DD_ORDER) | DD_ORDER.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [DD_ORDERLINE](DD_ORDERLINE) | DD_ORDERLINE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [FACT_ACCT](FACT_ACCT) | FACT_ACCT.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [FACT_ACCT_SUMMARY](FACT_ACCT_SUMMARY) | FACT_ACCT_SUMMARY.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [GL_DISTRIBUTION](GL_DISTRIBUTION) | GL_DISTRIBUTION.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [GL_DISTRIBUTIONLINE](GL_DISTRIBUTIONLINE) | GL_DISTRIBUTIONLINE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [GL_JOURNALLINE](GL_JOURNALLINE) | GL_JOURNALLINE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [HR_CONTRACT](HR_CONTRACT) | HR_CONTRACT.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [HR_MOVEMENT](HR_MOVEMENT) | HR_MOVEMENT.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| `I_FAJOURNAL` | I_FAJOURNAL.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| `I_GLJOURNAL` | I_GLJOURNAL.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | SET NULL |
+| `I_INVOICE` | I_INVOICE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | SET NULL |
+| `I_MOVEMENT` | I_MOVEMENT.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| `I_ORDER` | I_ORDER.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | SET NULL |
+| [M_INOUT](M_INOUT) | M_INOUT.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [M_INOUTLINE](M_INOUTLINE) | M_INOUTLINE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [M_INVENTORY](M_INVENTORY) | M_INVENTORY.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [M_MOVEMENT](M_MOVEMENT) | M_MOVEMENT.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [M_PRODUCTION](M_PRODUCTION) | M_PRODUCTION.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [PA_DOCUMENTSTATUS](PA_DOCUMENTSTATUS) | PA_DOCUMENTSTATUS.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [PA_REPORTCOLUMN](PA_REPORTCOLUMN) | PA_REPORTCOLUMN.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [PA_REPORTSOURCE](PA_REPORTSOURCE) | PA_REPORTSOURCE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [PP_COST_COLLECTOR](PP_COST_COLLECTOR) | PP_COST_COLLECTOR.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [PP_ORDER](PP_ORDER) | PP_ORDER.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [R_ISSUEPROJECT](R_ISSUEPROJECT) | R_ISSUEPROJECT.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [R_REQUEST](R_REQUEST) | R_REQUEST.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [R_REQUESTACTION](R_REQUESTACTION) | R_REQUESTACTION.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| [S_TIMEEXPENSELINE](S_TIMEEXPENSELINE) | S_TIMEEXPENSELINE.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | NO ACTION |
+| `T_AGING` | T_AGING.C_PROJECT_ID → C_PROJECT.C_PROJECT_ID | CASCADE |
+
+```mermaid
+erDiagram
+  AD_CLIENT ||--o{ C_PROJECT : ""
+  AD_ORG ||--o{ C_PROJECT : ""
+  AD_USER ||--o{ C_PROJECT : ""
+  C_ACTIVITY ||--o{ C_PROJECT : ""
+  C_BPARTNER ||--o{ C_PROJECT : ""
+  C_BPARTNER_LOCATION ||--o{ C_PROJECT : ""
+  C_CAMPAIGN ||--o{ C_PROJECT : ""
+  C_CURRENCY ||--o{ C_PROJECT : ""
+  C_PAYMENTTERM ||--o{ C_PROJECT : ""
+  C_PHASE ||--o{ C_PROJECT : ""
+  C_PROJECT ||--o{ A_ASSET : ""
+  C_PROJECT ||--o{ A_ASSET_ADDITION : ""
+  C_PROJECT ||--o{ C_ACCTSCHEMA_ELEMENT : ""
+  C_PROJECT ||--o{ C_CASH : ""
+  C_PROJECT ||--o{ C_CASHPLAN : ""
+  C_PROJECT ||--o{ C_CASHPLANLINE : ""
+  C_PROJECT ||--o{ C_INVOICE : ""
+  C_PROJECT ||--o{ C_INVOICEBATCHLINE : ""
+  C_PROJECT ||--o{ C_INVOICELINE : ""
+  C_PROJECT ||--o{ C_ORDER : ""
+  C_PROJECT ||--o{ C_ORDERLINE : ""
+  C_PROJECT ||--o{ C_PAYMENT : ""
+  C_PROJECT ||--o{ C_PAYMENTTRANSACTION : ""
+  C_PROJECT ||--o{ C_PROJECTISSUE : ""
+  C_PROJECT ||--o{ C_PROJECTLINE : ""
+  C_PROJECT ||--o{ C_PROJECTPHASE : ""
+  C_PROJECT ||--o{ C_PROJECT_ACCT : ""
+  C_PROJECT ||--o{ C_RECURRING : ""
+  C_PROJECTTYPE ||--o{ C_PROJECT : ""
+```
+
+33 more neighbour(s) not drawn.
+
+## Write behaviour
+
+- updates: **raw_sql_skips_updated**
+- deletes: **soft_delete_only**
+- change log: **recorded**
+- evidence: 2 citation(s)
+
+## Read by
+
+| kind | name |
+|---|---|
+| Procedure | [C_AcctSchema_Default_Copy](C_AcctSchema_Default_Copy()) |
+| View | `C_PROJECT_DETAILS_V` |
+| View | `C_PROJECT_DETAILS_VT` |
+| View | `C_PROJECT_HEADER_V` |
+| View | `C_PROJECT_HEADER_VT` |
+| View | `RV_FACT_ADAXA` |
+| View | `RV_PROJECTCYCLE` |
+| View | `RV_UNPOSTED` |
+| View | `c_project_details_v` |
+| View | `c_project_details_vt` |
+| View | `c_project_header_v` |
+| View | `c_project_header_vt` |
+| View | `rv_fact_adaxa` |
+| View | `rv_projectcycle` |
+| View | `rv_unposted` |
+
+## Schema history
+
+61 change(s); the latest:
+
+| applied | release | operation | column | tickets |
+|---|---|---|---|---|
+| 2023-04-09T15:47 | iD11 | `add_constraint` |  | IDEMPIERE-5567 |
+| 2023-04-09T15:47 | iD11 | `add_constraint` |  | IDEMPIERE-5567 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `drop_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+| 2021-12-05T16:45 | i8.2z | `add_constraint` |  | IDEMPIERE-5075 |
+
+## Notes
+
+_Business notes about this table._
